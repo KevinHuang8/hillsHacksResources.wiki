@@ -58,6 +58,3 @@ We also only covered an even small fraction of what Python can do, and what prog
 
 For programming in general, [I strongly recommend looking through this](https://www.reddit.com/r/learnprogramming/wiki/faq#wiki_getting_started). 
 
-
-
-# [< Prev](https://github.com/Kevun1/hillsHacksWorkshop/wiki/18.-Connection-To-Edtech)
